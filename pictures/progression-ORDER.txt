@@ -1,0 +1,4 @@
+progression-front34.jpg: tiles left-to-right, top-to-bottom = a b c d e final
+progression-rearclose.jpg: tiles left-to-right, top-to-bottom = c d e f final
+progression-side.jpg: tiles left-to-right, top-to-bottom = a b c d e f final
+progression-chase.jpg: tiles left-to-right, top-to-bottom = a b c d e f final

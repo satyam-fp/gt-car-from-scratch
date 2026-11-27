@@ -1,0 +1,3 @@
+The owner's asking, before a film of the game: "can you just change the player name as SATYAM, so my name can come on the back of car. also include MIXAR".
+
+Car 7 (red, the player's): the driver is SATYAM (the tail's band, larger than a title there, the roundels moved out to clear it; the roof rail; the game's tower and results), the title sponsor MIXAR (wing top and flap, bonnet, sills, sun strip) in place of the invented Tessaro. The owner's own name and company, as plain words in the livery's lettering; no logo. The number and the small invented sponsors stay; the other seven liveries and the model are untouched (the model came out byte for byte the same).

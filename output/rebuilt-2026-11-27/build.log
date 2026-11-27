@@ -1,0 +1,343 @@
+
+Warning! '~/Library/Application Support/Blender/5.1/scripts/startup/agent_3d_autoenable.py' has no register function, this is now a requirement for registerable scripts
+register_class(...):
+Warning: 'CG_Setting_panel' does not contain '_PT_' with prefix and suffix
+register_class(...):
+Warning: 'CG_General_Setting_Panel' does not contain '_PT_' with prefix and suffix
+register_class(...):
+Warning: 'CG_Street_Setting_Panel' does not contain '_PT_' with prefix and suffix
+register_class(...):
+Warning: 'CG_Park_Setting_Panel' does not contain '_PT_' with prefix and suffix
+register_class(...):
+Warning: 'CG_Street_Adv_Setting_Panel' does not contain '_PT_' with prefix and suffix
+register_class(...):
+Warning: 'CG_Traffic_Sim_Panel' does not contain '_PT_' with prefix and suffix
+register_class(...):
+Warning: 'CG_Night_Lighting_Panel' does not contain '_PT_' with prefix and suffix
+register_class(...):
+Warning: 'CG_Building_Panel' does not contain '_PT_' with prefix and suffix
+register_class(...):
+Warning: 'CG_Building_Advanced_Panel' does not contain '_PT_' with prefix and suffix
+register_class(...):
+Warning: 'CG_Building_Asset_Distribution_Panel' does not contain '_PT_' with prefix and suffix
+register_class(...):
+Warning: 'CG_Building_Floor_Plan_Panel' does not contain '_PT_' with prefix and suffix
+register_class(...):
+Warning: 'CG_Building_Additional_Assets_Panel' does not contain '_PT_' with prefix and suffix
+register_class(...):
+Warning: 'CG_Building_Roof_Assets_Panel' does not contain '_PT_' with prefix and suffix
+[agent_3d] listening on 127.0.0.1:9875
+ℹ️  blendkit: Verbose is enabled [13:50:11.257, addon_updater.py:150]
+ℹ️  blendkit: Read in JSON settings from file [13:50:11.257, addon_updater.py:150]
+ℹ️  blendkit: Ports reordered so first port is now 62485 (previous index was 0) [13:50:11.258, client_lib.py:156]
+Created history step e1f6691b-260c-4f07-915c-d4239b12cb61
+ℹ️  blendkit: Created new search history step [13:50:11.262, search.py:2698]
+ℹ️  blendkit: No temporarily enabled addons to clean up [13:50:11.262, download.py:419]
+[agent_3d] stopped
+ℹ️  blendkit: Unregistering Blendkit add-on [13:50:12.144, __init__.py:2973]
+ℹ️  blendkit: No temporarily enabled addons to clean up [13:50:12.144, download.py:419]
+00:02.102  render           | Saved: '/var/folders/h5/k8z_fngj1y1cgyvm70wchkfr0000gn/T/gtcar-dx74mha0/m.png'
+00:02.123  render           | Saved: '/var/folders/h5/k8z_fngj1y1cgyvm70wchkfr0000gn/T/gtcar-dx74mha0/m.png'
+00:02.146  render           | Saved: '/var/folders/h5/k8z_fngj1y1cgyvm70wchkfr0000gn/T/gtcar-dx74mha0/m.png'
+00:02.169  render           | Saved: '/var/folders/h5/k8z_fngj1y1cgyvm70wchkfr0000gn/T/gtcar-dx74mha0/m.png'
+00:02.194  render           | Saved: '/var/folders/h5/k8z_fngj1y1cgyvm70wchkfr0000gn/T/gtcar-dx74mha0/m.png'
+00:02.219  render           | Saved: '/var/folders/h5/k8z_fngj1y1cgyvm70wchkfr0000gn/T/gtcar-dx74mha0/m.png'
+00:02.236  render           | Saved: '/var/folders/h5/k8z_fngj1y1cgyvm70wchkfr0000gn/T/gtcar-dx74mha0/m.png'
+00:02.254  render           | Saved: '/var/folders/h5/k8z_fngj1y1cgyvm70wchkfr0000gn/T/gtcar-dx74mha0/m.png'
+00:02.270  render           | Saved: '/var/folders/h5/k8z_fngj1y1cgyvm70wchkfr0000gn/T/gtcar-dx74mha0/m.png'
+00:02.279  render           | Saved: '/var/folders/h5/k8z_fngj1y1cgyvm70wchkfr0000gn/T/gtcar-dx74mha0/m.png'
+00:02.297  render           | Saved: '/var/folders/h5/k8z_fngj1y1cgyvm70wchkfr0000gn/T/gtcar-dx74mha0/m.png'
+00:02.315  render           | Saved: '/var/folders/h5/k8z_fngj1y1cgyvm70wchkfr0000gn/T/gtcar-dx74mha0/m.png'
+00:02.328  render           | Saved: '/var/folders/h5/k8z_fngj1y1cgyvm70wchkfr0000gn/T/gtcar-dx74mha0/m.png'
+00:02.355  render           | Saved: '/var/folders/h5/k8z_fngj1y1cgyvm70wchkfr0000gn/T/gtcar-dx74mha0/m.png'
+00:02.371  render           | Saved: '/var/folders/h5/k8z_fngj1y1cgyvm70wchkfr0000gn/T/gtcar-dx74mha0/m.png'
+00:02.380  render           | Saved: '/var/folders/h5/k8z_fngj1y1cgyvm70wchkfr0000gn/T/gtcar-dx74mha0/m.png'
+00:02.399  render           | Saved: '/var/folders/h5/k8z_fngj1y1cgyvm70wchkfr0000gn/T/gtcar-dx74mha0/m.png'
+00:02.410  render           | Saved: '/var/folders/h5/k8z_fngj1y1cgyvm70wchkfr0000gn/T/gtcar-dx74mha0/m.png'
+00:02.440  render           | Saved: '/var/folders/h5/k8z_fngj1y1cgyvm70wchkfr0000gn/T/gtcar-dx74mha0/m.png'
+00:02.457  render           | Saved: '/var/folders/h5/k8z_fngj1y1cgyvm70wchkfr0000gn/T/gtcar-dx74mha0/m.png'
+00:02.473  render           | Saved: '/var/folders/h5/k8z_fngj1y1cgyvm70wchkfr0000gn/T/gtcar-dx74mha0/m.png'
+00:02.485  render           | Saved: '/var/folders/h5/k8z_fngj1y1cgyvm70wchkfr0000gn/T/gtcar-dx74mha0/m.png'
+00:02.508  render           | Saved: '/var/folders/h5/k8z_fngj1y1cgyvm70wchkfr0000gn/T/gtcar-dx74mha0/m.png'
+00:02.524  render           | Saved: '/var/folders/h5/k8z_fngj1y1cgyvm70wchkfr0000gn/T/gtcar-dx74mha0/m.png'
+00:02.542  render           | Saved: '/var/folders/h5/k8z_fngj1y1cgyvm70wchkfr0000gn/T/gtcar-dx74mha0/m.png'
+00:02.558  render           | Saved: '/var/folders/h5/k8z_fngj1y1cgyvm70wchkfr0000gn/T/gtcar-dx74mha0/m.png'
+00:02.577  render           | Saved: '/var/folders/h5/k8z_fngj1y1cgyvm70wchkfr0000gn/T/gtcar-dx74mha0/m.png'
+00:02.591  render           | Saved: '/var/folders/h5/k8z_fngj1y1cgyvm70wchkfr0000gn/T/gtcar-dx74mha0/m.png'
+00:02.598  render           | Saved: '/var/folders/h5/k8z_fngj1y1cgyvm70wchkfr0000gn/T/gtcar-dx74mha0/m.png'
+00:02.617  render           | Saved: '/var/folders/h5/k8z_fngj1y1cgyvm70wchkfr0000gn/T/gtcar-dx74mha0/m.png'
+00:02.635  render           | Saved: '/var/folders/h5/k8z_fngj1y1cgyvm70wchkfr0000gn/T/gtcar-dx74mha0/m.png'
+00:02.650  render           | Saved: '/var/folders/h5/k8z_fngj1y1cgyvm70wchkfr0000gn/T/gtcar-dx74mha0/m.png'
+00:02.668  render           | Saved: '/var/folders/h5/k8z_fngj1y1cgyvm70wchkfr0000gn/T/gtcar-dx74mha0/m.png'
+00:02.686  render           | Saved: '/var/folders/h5/k8z_fngj1y1cgyvm70wchkfr0000gn/T/gtcar-dx74mha0/m.png'
+00:02.709  render           | Saved: '/var/folders/h5/k8z_fngj1y1cgyvm70wchkfr0000gn/T/gtcar-dx74mha0/m.png'
+00:02.729  render           | Saved: '/var/folders/h5/k8z_fngj1y1cgyvm70wchkfr0000gn/T/gtcar-dx74mha0/m.png'
+00:02.750  render           | Saved: '/var/folders/h5/k8z_fngj1y1cgyvm70wchkfr0000gn/T/gtcar-dx74mha0/m.png'
+00:02.783  render           | Saved: '/var/folders/h5/k8z_fngj1y1cgyvm70wchkfr0000gn/T/gtcar-dx74mha0/m.png'
+addon_utils.disable: bl_ext.lab_blender_org.mcp not enabled
+gtcar [  1.8s] lettering drawn: 38 labels
+<pack>/kit/tools/gtcar.py:195: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m.use_nodes = True
+gtcar [  1.9s] lamp notes: crest [(0.795, -2.158, 0.511), (0.84, -2.049, 0.565), (0.929, -1.963, 0.669), (1.003, -1.93, 0.798)] valley [(0.674, -2.231, 0.489), (0.689, -2.14, 0.54), (0.72, -2.044, 0.637), (0.762, -1.933, 0.756)] row 5 [(0.853, -2.045, 0.436), (0.934, -1.975, 0.499), (0.957, -1.895, 0.567)]
+gtcar [  2.5s] headlamps: 6 projectors stand on the housings' floors (of 6)
+gtcar [  3.3s] triangles 94079
+gtcar [  6.7s] places found for the paint's texels
+gtcar [  8.5s] wrote <pack>/kit/out/livery_red.jpg 1044 KB
+gtcar [ 10.2s] wrote <pack>/kit/out/livery_blue.jpg 1206 KB
+gtcar [ 11.6s] wrote <pack>/kit/out/livery_yellow.jpg 335 KB
+gtcar [ 13.0s] wrote <pack>/kit/out/livery_green.jpg 324 KB
+gtcar [ 14.4s] wrote <pack>/kit/out/livery_white.jpg 309 KB
+gtcar [ 16.2s] wrote <pack>/kit/out/livery_black.jpg 387 KB
+gtcar [ 18.1s] wrote <pack>/kit/out/livery_pink.jpg 407 KB
+gtcar [ 19.6s] wrote <pack>/kit/out/livery_teal.jpg 345 KB
+INFO Draco mesh compression is available, use library at /Applications/Blender.app/Contents/Resources/5.1/scripts/addons_core/io_scene_gltf2/libextern_draco.dylib
+13:50:30 | INFO: Starting glTF 2.0 export
+13:50:30 | INFO: Extracting primitive: Aerials
+13:50:30 | INFO: Primitives created: 1
+13:50:30 | INFO: Extracting primitive: Body.001
+13:50:31 | INFO: Primitives created: 6
+13:50:31 | INFO: Extracting primitive: Cabin
+13:50:31 | INFO: Primitives created: 11
+13:50:31 | INFO: Extracting primitive: CabinLining
+13:50:31 | INFO: Primitives created: 1
+13:50:31 | INFO: Extracting primitive: Diffuser
+13:50:31 | INFO: Primitives created: 1
+13:50:31 | INFO: Extracting primitive: DivePlanes
+13:50:31 | INFO: Primitives created: 1
+13:50:31 | INFO: Extracting primitive: DuctVanes
+13:50:31 | INFO: Primitives created: 1
+13:50:31 | INFO: Extracting primitive: Exhausts
+13:50:31 | INFO: Primitives created: 2
+13:50:31 | INFO: Extracting primitive: ExhaustShield
+13:50:31 | INFO: Primitives created: 2
+13:50:31 | INFO: Extracting primitive: Fasteners
+13:50:31 | INFO: Primitives created: 1
+13:50:31 | INFO: Extracting primitive: FuelCap
+13:50:31 | INFO: Primitives created: 1
+13:50:31 | INFO: Extracting primitive: Grille
+13:50:31 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+13:50:31 | INFO: Primitives created: 1
+13:50:31 | INFO: Extracting primitive: HeadlampLens
+13:50:31 | INFO: Primitives created: 1
+13:50:31 | INFO: Extracting primitive: Headlamps
+13:50:31 | INFO: Primitives created: 4
+13:50:31 | INFO: Extracting primitive: Louvres
+13:50:31 | INFO: Primitives created: 1
+13:50:31 | INFO: Extracting primitive: Mirrors
+13:50:31 | INFO: Primitives created: 2
+13:50:31 | INFO: Extracting primitive: RainLight
+13:50:31 | INFO: Primitives created: 2
+13:50:31 | INFO: Extracting primitive: LampSpillA
+13:50:31 | INFO: Primitives created: 1
+13:50:31 | INFO: Extracting primitive: RearLampLens
+13:50:31 | INFO: Primitives created: 1
+13:50:31 | INFO: Extracting primitive: RearLamps
+13:50:31 | INFO: Primitives created: 7
+13:50:31 | INFO: Extracting primitive: RoadSpillA
+13:50:31 | INFO: Primitives created: 1
+13:50:31 | INFO: Extracting primitive: RoofScoop
+13:50:31 | INFO: Primitives created: 2
+13:50:31 | INFO: Extracting primitive: Wing
+13:50:31 | INFO: Primitives created: 1
+13:50:31 | INFO: Extracting primitive: WingBrackets
+13:50:31 | INFO: Primitives created: 1
+13:50:31 | INFO: Extracting primitive: WingFasteners
+13:50:31 | INFO: Primitives created: 1
+13:50:31 | INFO: Extracting primitive: WingMounts
+13:50:31 | INFO: Primitives created: 1
+13:50:31 | INFO: Extracting primitive: BarLamp
+13:50:31 | INFO: Primitives created: 3
+13:50:31 | INFO: Extracting primitive: Ducktail
+13:50:31 | INFO: Primitives created: 1
+13:50:31 | INFO: Extracting primitive: Fin
+13:50:31 | INFO: Primitives created: 1
+13:50:31 | INFO: Extracting primitive: LampBlanksB
+13:50:31 | INFO: Primitives created: 1
+13:50:31 | INFO: Extracting primitive: LampSpillB
+13:50:31 | INFO: Primitives created: 1
+13:50:31 | INFO: Extracting primitive: RoadSpillB
+13:50:31 | INFO: Primitives created: 1
+13:50:31 | INFO: Extracting primitive: LampBlanksC
+13:50:31 | INFO: Primitives created: 1
+13:50:31 | INFO: Extracting primitive: LampSpillC
+13:50:31 | INFO: Primitives created: 1
+13:50:31 | INFO: Extracting primitive: RoadSpillC
+13:50:31 | INFO: Primitives created: 1
+13:50:31 | INFO: Extracting primitive: RoundLampLens
+13:50:31 | INFO: Primitives created: 1
+13:50:31 | INFO: Extracting primitive: RoundLamps
+13:50:31 | INFO: Primitives created: 4
+13:50:31 | INFO: Extracting primitive: WingLow
+13:50:31 | INFO: Primitives created: 1
+13:50:31 | INFO: Extracting primitive: WingLowPlates
+13:50:31 | INFO: Primitives created: 1
+13:50:31 | INFO: Extracting primitive: Silencer
+13:50:31 | INFO: Primitives created: 2
+13:50:31 | INFO: Extracting primitive: Skirts
+13:50:31 | INFO: Primitives created: 1
+13:50:31 | INFO: Extracting primitive: Splitter
+13:50:31 | INFO: Primitives created: 1
+13:50:31 | INFO: Extracting primitive: SunStrip
+13:50:31 | INFO: Primitives created: 2
+13:50:31 | INFO: Extracting primitive: TailFasteners
+13:50:31 | INFO: Primitives created: 1
+13:50:31 | INFO: Extracting primitive: TailFrame
+13:50:31 | INFO: Primitives created: 1
+13:50:31 | INFO: Extracting primitive: TailMesh
+13:50:31 | INFO: Primitives created: 1
+13:50:31 | INFO: Extracting primitive: TailPlate
+13:50:31 | INFO: Primitives created: 1
+13:50:31 | INFO: Extracting primitive: TailPlateStays
+13:50:31 | INFO: Primitives created: 1
+13:50:31 | INFO: Extracting primitive: TailSubframe
+13:50:31 | INFO: Primitives created: 1
+13:50:31 | INFO: Extracting primitive: TowHooks
+13:50:31 | INFO: Primitives created: 1
+13:50:31 | INFO: Extracting primitive: WheelFBarrel
+13:50:31 | INFO: Primitives created: 3
+13:50:31 | INFO: Extracting primitive: WheelFPadBehind
+13:50:31 | INFO: Primitives created: 1
+13:50:31 | INFO: Extracting primitive: WheelFDisc
+13:50:31 | INFO: Primitives created: 2
+13:50:31 | INFO: Extracting primitive: WheelFNut
+13:50:31 | INFO: Primitives created: 1
+13:50:31 | INFO: Extracting primitive: WheelFRim
+13:50:31 | INFO: Primitives created: 1
+13:50:31 | INFO: Extracting primitive: WheelFStreak1
+13:50:31 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+13:50:31 | INFO: Primitives created: 1
+13:50:31 | INFO: Extracting primitive: WheelFStreak2
+13:50:31 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+13:50:31 | INFO: Primitives created: 1
+13:50:31 | INFO: Extracting primitive: WheelFStreak3
+13:50:31 | WARNING: More than one shader node tex image used for a texture. The resulting glTF sampler will behave like the first shader node tex image.
+13:50:31 | INFO: Primitives created: 1
+13:50:31 | INFO: Extracting primitive: WheelFTread
+13:50:31 | INFO: Primitives created: 1
+13:50:31 | INFO: Extracting primitive: WheelFTyre
+13:50:31 | INFO: Primitives created: 1
+13:50:31 | INFO: Extracting primitive: WheelFTyreBlur
+13:50:31 | INFO: Primitives created: 1
+13:50:31 | INFO: Extracting primitive: WheelFBarrelR
+13:50:31 | INFO: Primitives created: 3
+13:50:31 | INFO: Extracting primitive: WheelFPadAheadR
+13:50:31 | INFO: Primitives created: 1
+13:50:31 | INFO: Extracting primitive: WheelFDiscR
+13:50:31 | INFO: Primitives created: 2
+13:50:31 | INFO: Extracting primitive: WheelFNutR
+13:50:31 | INFO: Primitives created: 1
+13:50:31 | INFO: Extracting primitive: WheelFRimR
+13:50:31 | INFO: Primitives created: 1
+13:50:31 | INFO: Extracting primitive: WheelFStreak1R
+13:50:31 | INFO: Primitives created: 1
+13:50:31 | INFO: Extracting primitive: WheelFStreak2R
+13:50:31 | INFO: Primitives created: 1
+13:50:31 | INFO: Extracting primitive: WheelFStreak3R
+13:50:31 | INFO: Primitives created: 1
+13:50:31 | INFO: Extracting primitive: WheelFTreadR
+13:50:31 | INFO: Primitives created: 1
+13:50:31 | INFO: Extracting primitive: WheelFTyreR
+13:50:31 | INFO: Primitives created: 1
+13:50:31 | INFO: Extracting primitive: WheelFTyreBlurR
+13:50:31 | INFO: Primitives created: 1
+13:50:31 | INFO: Extracting primitive: WheelRBarrel
+13:50:31 | INFO: Primitives created: 3
+13:50:31 | INFO: Extracting primitive: WheelRPadAhead
+13:50:31 | INFO: Primitives created: 1
+13:50:31 | INFO: Extracting primitive: WheelRDisc
+13:50:31 | INFO: Primitives created: 2
+13:50:31 | INFO: Extracting primitive: WheelRNut
+13:50:31 | INFO: Primitives created: 1
+13:50:31 | INFO: Extracting primitive: WheelRRim
+13:50:31 | INFO: Primitives created: 1
+13:50:31 | INFO: Extracting primitive: WheelRStreak1
+13:50:31 | INFO: Primitives created: 1
+13:50:31 | INFO: Extracting primitive: WheelRStreak2
+13:50:31 | INFO: Primitives created: 1
+13:50:31 | INFO: Extracting primitive: WheelRStreak3
+13:50:31 | INFO: Primitives created: 1
+13:50:31 | INFO: Extracting primitive: WheelRTread
+13:50:31 | INFO: Primitives created: 1
+13:50:31 | INFO: Extracting primitive: WheelRTyre
+13:50:31 | INFO: Primitives created: 1
+13:50:31 | INFO: Extracting primitive: WheelRTyreBlur
+13:50:31 | INFO: Primitives created: 1
+13:50:31 | INFO: Extracting primitive: WheelRBarrelR
+13:50:31 | INFO: Primitives created: 3
+13:50:31 | INFO: Extracting primitive: WheelRPadBehindR
+13:50:31 | INFO: Primitives created: 1
+13:50:31 | INFO: Extracting primitive: WheelRDiscR
+13:50:31 | INFO: Primitives created: 2
+13:50:31 | INFO: Extracting primitive: WheelRNutR
+13:50:31 | INFO: Primitives created: 1
+13:50:31 | INFO: Extracting primitive: WheelRRimR
+13:50:31 | INFO: Primitives created: 1
+13:50:31 | INFO: Extracting primitive: WheelRStreak1R
+13:50:31 | INFO: Primitives created: 1
+13:50:31 | INFO: Extracting primitive: WheelRStreak2R
+13:50:31 | INFO: Primitives created: 1
+13:50:31 | INFO: Extracting primitive: WheelRStreak3R
+13:50:31 | INFO: Primitives created: 1
+13:50:31 | INFO: Extracting primitive: WheelRTreadR
+13:50:31 | INFO: Primitives created: 1
+13:50:31 | INFO: Extracting primitive: WheelRTyreR
+13:50:31 | INFO: Primitives created: 1
+13:50:31 | INFO: Extracting primitive: WheelRTyreBlurR
+13:50:31 | INFO: Primitives created: 1
+13:50:31 | INFO: Extracting primitive: WindowNet
+13:50:31 | INFO: Primitives created: 1
+13:50:31 | INFO: Extracting primitive: WindowVent
+13:50:31 | INFO: Primitives created: 1
+13:50:31 | INFO: Finished glTF 2.0 export in 0.15395784378051758 s
+
+gtcar [ 19.8s] wrote <pack>/kit/out/gtcar.glb 3.13 MB
+gtcar [ 19.9s] shadow hull 3714 triangles
+13:50:31 | INFO: Starting glTF 2.0 export
+13:50:31 | INFO: Extracting primitive: Body.003
+13:50:31 | INFO: Primitives created: 1
+13:50:31 | INFO: Extracting primitive: ShadowWheels
+13:50:31 | INFO: Primitives created: 1
+13:50:31 | INFO: Finished glTF 2.0 export in 0.004809141159057617 s
+
+gtcar [ 19.9s] wrote <pack>/kit/out/gtcar_shadow.glb 0.08 MB
+13:50:31 | INFO: Data are loaded, start creating Blender stuff
+13:50:31 | INFO: Blender create Mesh node female_v006lowresUV.001
+13:50:31 | INFO: Blender create Mesh node helmet stripe 7
+13:50:31 | INFO: glTF import finished in 0.01s
+gtcar [ 19.9s] driver: hands about [ 0.    -0.623  0.766] from [-0.262 -0.785  0.617] to [ 0.262 -0.401  0.866]
+<pack>/kit/tools/gtcar.py:3510: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  world.use_nodes = True
+gtcar [ 20.2s] sky <pack>/kit/target/download/evening_road_01_puresky_4k.hdr: sun at azimuth 145, elevation 10 degrees
+00:22.562  render           | Saved: '<pack>/kit/out/check/chase.jpg'
+gtcar [ 21.6s] picture <pack>/kit/out/check/chase.jpg
+00:23.485  render           | Saved: '<pack>/kit/out/check/chasenear.jpg'
+gtcar [ 22.5s] picture <pack>/kit/out/check/chasenear.jpg
+00:24.400  render           | Saved: '<pack>/kit/out/check/chaseoff.jpg'
+gtcar [ 23.5s] picture <pack>/kit/out/check/chaseoff.jpg
+00:25.366  render           | Saved: '<pack>/kit/out/check/rear34.jpg'
+gtcar [ 24.4s] picture <pack>/kit/out/check/rear34.jpg
+00:26.324  render           | Saved: '<pack>/kit/out/check/rearclose.jpg'
+gtcar [ 25.4s] picture <pack>/kit/out/check/rearclose.jpg
+00:27.317  render           | Saved: '<pack>/kit/out/check/front34.jpg'
+gtcar [ 26.4s] picture <pack>/kit/out/check/front34.jpg
+00:27.918  render           | Saved: '<pack>/kit/out/check/side.jpg'
+gtcar [ 27.0s] picture <pack>/kit/out/check/side.jpg
+00:28.837  render           | Saved: '<pack>/kit/out/check/wheel.jpg'
+gtcar [ 27.9s] picture <pack>/kit/out/check/wheel.jpg
+00:29.817  render           | Saved: '<pack>/kit/out/check/cabin.jpg'
+gtcar [ 28.9s] picture <pack>/kit/out/check/cabin.jpg
+00:30.606  render           | Saved: '<pack>/kit/out/check/eye.jpg'
+gtcar [ 29.7s] picture <pack>/kit/out/check/eye.jpg
+00:31.828  render           | Saved: '<pack>/kit/out/check/top.jpg'
+gtcar [ 30.9s] picture <pack>/kit/out/check/top.jpg
+00:33.053  render           | Saved: '<pack>/kit/out/check/front34_blue.jpg'
+gtcar [ 32.1s] picture <pack>/kit/out/check/front34_blue.jpg
+00:33.950  render           | Saved: '<pack>/kit/out/check/chase_blue.jpg'
+gtcar [ 33.0s] picture <pack>/kit/out/check/chase_blue.jpg
+00:34.983  render           | Saved: '<pack>/kit/out/check/chasenear_blue.jpg'
+gtcar [ 34.0s] picture <pack>/kit/out/check/chasenear_blue.jpg
+00:36.055  render           | Saved: '<pack>/kit/out/check/rear34_blue.jpg'
+gtcar [ 35.1s] picture <pack>/kit/out/check/rear34_blue.jpg
+Blender 5.1.0 (hash adfe2921d5f3 built 2026-03-17 01:48:20)
+
+Blender quit

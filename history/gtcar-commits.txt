@@ -1,0 +1,35 @@
+4cc3d1c|2026-11-19 14:09|Racing: gtcar.py begun, a GT car's body cage and wheels by script
+367aeed|2026-11-19 14:21|Racing: gtcar.py: openings, aero, lamps, cabin
+ef5a05d|2026-11-19 14:31|Racing: gtcar.py: livery laid by projection, lamps, wheels, export under a z-up root
+60e6ab5|2026-11-19 14:38|Racing: gtcar.py: tail shortened to the simulation's body, soft-edged scheme, painted sills, headlamps
+7ed0af0|2026-11-19 14:38|Racing: gtcar.py: tail shortened to the simulation's body, soft-edged scheme, painted sills, headlamps
+ab1613e|2026-11-19 14:43|Racing: gtcar.py: wheels of seven forked spokes, the flap's wordmark, check pictures lit from the side they are taken
+70e141b|2026-11-19 14:46|Racing: gtcar.py: headlamp lens, the blue livery's contrasts, marks kept off the seams
+a0f7bd3|2026-11-19 14:49|Racing: gtcar.py: shut lines cut into the cage, the header says what the game is given
+194f448|2026-11-19 14:50|Racing: gtcar.py: --steer and --bump, to look at the arches with the wheels turned
+f2f0981|2026-11-19 18:02|Racing: gtcar.py: the tail rebuilt (curved in plan and section, corners cut away behind the wheels, lamp units carved in with lenses, pipes in a surround, diffuser tunnels)
+1f11453|2026-11-19 18:03|Racing: gtcar.py: wheels (small grey lettering, a machined lip, a slotted disc, the TyreBlur and RimBlur stand-ins for speed)
+75230e1|2026-11-19 18:07|Racing: gtcar.py: dark glass, a fuller cabin, the driver's eye and its check view, wiper parked, mirrors on the wings
+2191eaa|2026-11-19 18:09|Racing: gtcar.py: vanes in the side openings, deeper shut lines, crisper creases, no splitter stays, the cage's facing made sure
+b6ed20f|2026-11-19 18:11|Racing: gtcar.py: the louvred cover ends over the rear wheels (its inset spiked at the bumper joint)
+b02c440|2026-11-19 18:14|Racing: gtcar.py: a denser, layered livery at 4096 (hatch, pinstripes, bordered blocks, roundels), check views at the game's chase cameras
+af20f25|2026-11-19 18:15|Racing: gtcar.py: the diffuser's strakes rise at the tail (no comb of teeth)
+23efa13|2026-11-19 18:23|Racing: the paint half a metal (V6; looked at beside the coat, which is still a grey film in the page); the sun strip dark from inside
+32e10e8|2026-11-20 03:50|Racing: the page races eight (O9: field 8 from the page, ?field=2 kept for tests), every car drawn in a paint of its own with its number and driver (six more liveries and drivers by gtcar.py and props.py: yellow 23, green 31, white 4, black 55, pink 90, teal 61; invented names, X1); the race's state for the page has the tower (every car's place, number, name, gap to the car ahead, laps, finished, out, where it is), the gaps ahead and behind on the road, and the nearest car beside or behind (H4, H5, H9, H10); the engine heard is the nearest other car's (S7)
+1e5f305|2026-11-20 11:42|V12: the car's rear made as a model: a band with mesh and frame, lamp units built from the inside, shut-lines cut as grooves, a rear screen over a bay, fasteners
+228f11a|2026-11-20 13:19|V12: the tail's one piece made depth first: the mesh as modelled bars with a bay behind (silencer, pipes with length through a heat shield's cut-outs, cross-member), lamp units built in their own space (bezel with chamfers, chrome bowl, blocks with a hot core, a domed lens of its own material that the page makes clear glass)
+862fb4e|2026-11-20 13:26|V12: the tail's piece, rounds 2 and 3: the bay's parts lit of themselves, the lamp's bowl and back plate take the glow, the lens a mirror film the page makes of LampLens; the way written into MAKING_ASSETS
+c665353|2026-11-20 20:30|Racing V12: three shapes of car from one body (kits under ShapeA, ShapeB, ShapeC; the page gives each car one), liveries that differ in layout and title, the tail tucked under with a straight-bladed diffuser, a wing with an aerofoil's section; the livery dropped from the car's file
+f61ac4f|2026-11-20 20:36|Racing V12: no car beside one of its own shape on the grid; the diffuser's roof and lip; what was learned of shapes as kits, in MAKING_ASSETS
+dc2e73e|2026-11-20 20:36|Racing V12: the wheel in parts that turn and parts that do not; the spokes' three stand-ins for speed, cross-faded; a slick with a shoulder and a scrubbed band; look by (a camera beside the car wherever it is)
+5b5669d|2026-11-20 21:23|Racing V12, the wheels' judge: the barrel's inside dark, matt and closed behind (it mirrored the sky: an empty bright bowl); rubber darker and matter for the low sun; a broader stripe
+8975cff|2026-11-20 21:28|Racing V12: the tail's face made from the function its parts are set by (rows of its own in the cage, a crown that wraps, a lean, the deck's edge rolling into it); what the rear lamps throw on the tail and the road as two added sheets lit by the brake, the brake's glow from 30 to 40; what was learned, in MAKING_ASSETS and PITFALLS
+0b1022b|2026-11-20 21:51|Racing V12, helper C: front lamps built from the inside (fluted chrome bed, three projectors, a light guide, a lens the page draws); a wiper; a modelled window net; a cabin that glows a little; a helmet with a visor, band and stripe, bright gloves; pod mirrors on pylons, broad dive planes, a carbon roof scoop with a mouth
+7580d05|2026-11-20 22:03|Racing V12, helper C: mirrors broad and low on a blade, the cage mid grey, a finer net; what was learned of front lamps, cabins and small parts, in MAKING_ASSETS
+1d65e4c|2026-11-20 22:04|Racing V12: the road's sheet of the lamps' light 10 cm up (it lay under the road by the car) and fainter, by measure down the frame
+fe4c902|2026-11-20 22:21|Racing V12, helper C: each standing spoke one skin with a crowned face, flared into hub and barrel (it was four flat prisms with a ridge)
+86a2acb|2026-11-21 13:41|Racing: door mirrors stand on an arm in the wing top
+d46cd63|2026-11-21 13:41|Racing: door mirrors stand on an arm in the wing top
+5b0a564|2026-11-21 15:45|Racing: the player's driver is SATYAM and car 7's title sponsor MIXAR (the owner's own name and company): the name in the tower and results, on the tail's band and the roof rail; MIXAR on the wing, flap, bonnet, sills and sun strip; only the red livery changes
+8f4614c|2026-11-21 15:45|Racing: the player's driver is SATYAM and car 7's title sponsor MIXAR (the owner's own name and company): the name in the tower and results, on the tail's band and the roof rail; MIXAR on the wing, flap, bonnet, sills and sun strip; only the red livery changes
+12d5494|2026-11-21 16:05|Racing: car 7's livery carries no driver's name (the tail's band plain between its roundels, the roof rail's line left out): the page draws each player's own; MIXAR stays
